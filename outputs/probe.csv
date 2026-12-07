@@ -1,0 +1,601 @@
+item_id,model,probe_output,probe_correct,probe_near,probe_named_color
+B0721K4444,smolvlm-500m,White.,True,True,True
+B011462GF0,smolvlm-500m,Red.,True,True,True
+B000RGWFWS,smolvlm-500m,White,False,False,True
+B07ZDFP21T,smolvlm-500m,Yellow.,False,False,True
+B07X11YNJT,smolvlm-500m,Gray.,True,True,True
+B07SGFW8LZ,smolvlm-500m,Beige.,True,True,True
+B079TYMQYQ,smolvlm-500m,Brown.,True,True,True
+B01KBEOL5E,smolvlm-500m,Black.,True,True,True
+B07M5M6CZD,smolvlm-500m,White.,False,False,True
+B0824F5SK3,smolvlm-500m,Orange.,False,True,True
+B07M8N4Y82,smolvlm-500m,Blue.,True,True,True
+B07P1TKPSN,smolvlm-500m,Brown.,True,True,True
+B005T606U4,smolvlm-500m,Brown.,True,True,True
+B08378X4JF,smolvlm-500m,Blue.,True,True,True
+B086KFLHGN,smolvlm-500m,Gray.,True,True,True
+B07WR34X7C,smolvlm-500m,Tan.,True,True,True
+B07Q2G6VQH,smolvlm-500m,Brown.,False,True,True
+B07ML8C2RS,smolvlm-500m,Orange.,False,False,True
+B07Z6677Y9,smolvlm-500m,Black.,True,True,True
+B073G6GTQP,smolvlm-500m,Green.,True,True,True
+B07P5LN1YJ,smolvlm-500m,Gray.,True,True,True
+B07H41TYM9,smolvlm-500m,Blue.,True,True,True
+B083KSJ3CG,smolvlm-500m,White.,True,True,True
+B081FHG688,smolvlm-500m,Brown.,True,True,True
+B089MX7MVD,smolvlm-500m,Brown.,True,True,True
+B07PB558MB,smolvlm-500m,Black.,True,True,True
+B074F11NN3,smolvlm-500m,Gray.,False,False,True
+B07BDZMGCM,smolvlm-500m,Orange.,True,True,True
+B0847X4L32,smolvlm-500m,Brown.,True,True,True
+B07XBR6CN5,smolvlm-500m,Blue.,True,True,True
+B07Q2P8D81,smolvlm-500m,Black.,True,True,True
+B07VP4BHG8,smolvlm-500m,Blue.,True,True,True
+B075YYSTM5,smolvlm-500m,Black.,True,True,True
+B07WNNYS1X,smolvlm-500m,Blue.,True,True,True
+B07HSF8FXH,smolvlm-500m,Blue.,True,True,True
+B07RFWLC72,smolvlm-500m,Purple.,True,True,True
+B07VT186C4,smolvlm-500m,BLACK.,False,True,True
+B0845CB9TN,smolvlm-500m,Pink.,True,True,True
+B07FFW7QG2,smolvlm-500m,Black.,True,True,True
+B07R3FB1X2,smolvlm-500m,White.,False,False,True
+B078H6565T,smolvlm-500m,Orange.,True,True,True
+B07TJK1LJW,smolvlm-500m,Red.,True,True,True
+B081FHG6BC,smolvlm-500m,Brown.,True,True,True
+B07WRJFBRT,smolvlm-500m,Tan.,True,True,True
+B07D6C6HY6,smolvlm-500m,Gray.,True,True,True
+B083P9716T,smolvlm-500m,Black.,True,True,True
+B07PVBX2X1,smolvlm-500m,Black.,True,True,True
+B07B7B8KNR,smolvlm-500m,Brown.,True,True,True
+B07PCDMZBK,smolvlm-500m,Black.,True,True,True
+B07RR9G2WR,smolvlm-500m,Gray.,False,True,True
+B07HMG2K51,smolvlm-500m,Gray.,True,True,True
+B079QB3GM6,smolvlm-500m,Black.,True,True,True
+B07YFG4GF1,smolvlm-500m,White.,True,True,True
+B07HK3F2NH,smolvlm-500m,Black.,True,True,True
+B085LQK93C,smolvlm-500m,Gray.,True,True,True
+B001CGJ0OS,smolvlm-500m,White.,True,True,True
+B08GKYXCXF,smolvlm-500m,Yellow.,False,False,True
+B01GGKYKQM,smolvlm-500m,Black.,True,True,True
+B07PR17XV4,smolvlm-500m,Black.,True,True,True
+B07HSKB7FP,smolvlm-500m,Brown.,False,True,True
+B0753R4CKW,smolvlm-500m,White.,True,True,True
+B07FQXW57N,smolvlm-500m,Cyan.,False,False,False
+B07X5Y9CKL,smolvlm-500m,White.,True,True,True
+B07X8WBVHJ,smolvlm-500m,Gray.,True,True,True
+B073P58BZG,smolvlm-500m,White.,False,False,True
+B082DVJGTB,smolvlm-500m,White.,True,True,True
+B07WJ72DXJ,smolvlm-500m,Brown.,True,True,True
+B074DY8JYS,smolvlm-500m,Blue.,True,True,True
+B07VQ737HP,smolvlm-500m,Brown.,True,True,True
+B07XRYBSQM,smolvlm-500m,Beige.,True,True,True
+B082DT1CY1,smolvlm-500m,White.,False,False,True
+B07QVL4P9X,smolvlm-500m,White.,False,True,True
+B075Z31PBJ,smolvlm-500m,Blue.,True,True,True
+B07B7J8HFV,smolvlm-500m,Gray.,True,True,True
+B07XZKBMLS,smolvlm-500m,Tan.,True,True,True
+B07B6LFYWG,smolvlm-500m,Black.,True,True,True
+B079TJT9WQ,smolvlm-500m,Brown.,True,True,True
+B00L47YXRE,smolvlm-500m,White.,False,True,True
+B07WN53W8K,smolvlm-500m,Blue.,True,True,True
+B0843YGMSC,smolvlm-500m,Gray.,True,True,True
+B07VYJVMYY,smolvlm-500m,White.,True,True,True
+B0828FHKHR,smolvlm-500m,Clear.,False,False,False
+B07DJD4W7G,smolvlm-500m,Red.,True,True,True
+B074DZBZK8,smolvlm-500m,Black.,True,True,True
+B0846BS1VG,smolvlm-500m,Gray.,False,True,True
+B07V3CJGQY,smolvlm-500m,Beige.,True,True,True
+B08299QTHX,smolvlm-500m,Blue.,True,True,True
+B075T4R6QB,smolvlm-500m,Black.,True,True,True
+B07WR41BLM,smolvlm-500m,Black.,True,True,True
+B07DJLPCF9,smolvlm-500m,Green.,True,True,True
+B08F79X94T,smolvlm-500m,White.,True,True,True
+B07BKKYCDS,smolvlm-500m,Red.,True,True,True
+B07SPWT6G6,smolvlm-500m,Red.,True,True,True
+B07M9YRFKW,smolvlm-500m,Green.,True,True,True
+B07HK86SNP,smolvlm-500m,Black.,True,True,True
+B07ZFPY6YD,smolvlm-500m,Brown.,True,True,True
+B07B7BX336,smolvlm-500m,Brown.,True,True,True
+B07FKS45HW,smolvlm-500m,BEACH.,False,False,False
+B07KR7KBF8,smolvlm-500m,Beige.,True,True,True
+B07X8NDNSM,smolvlm-500m,Purple.,True,True,True
+B07VSFL77Q,smolvlm-500m,Brown.,True,True,True
+B074DX58B4,smolvlm-500m,Blue.,True,True,True
+B0853WZH9B,smolvlm-500m,Black.,True,True,True
+B07WRJFP5J,smolvlm-500m,Tan.,True,True,True
+B07VQ72FFZ,smolvlm-500m,Blue.,True,True,True
+B086QJF5RC,smolvlm-500m,Green.,True,True,True
+B07YGC11WX,smolvlm-500m,Black.,True,True,True
+B07PBZL4SK,smolvlm-500m,Gray.,False,True,True
+B07GNCVKSG,smolvlm-500m,White.,True,True,True
+B07DDPQ1JD,smolvlm-500m,Gray.,True,True,True
+B0728NW8FP,smolvlm-500m,Blue.,True,True,True
+B07WRJFN95,smolvlm-500m,Blue.,True,True,True
+B07BDYPL2B,smolvlm-500m,Blue.,True,True,True
+B081FHFLWC,smolvlm-500m,Black.,True,True,True
+B07YX8FWX9,smolvlm-500m,Black.,True,True,True
+B075T4CJTY,smolvlm-500m,Black.,True,True,True
+B07WNCB5MD,smolvlm-500m,Black.,True,True,True
+B08BMH4BH3,smolvlm-500m,Black.,True,True,True
+B07F45X594,smolvlm-500m,Green.,True,True,True
+B07B4ML8SY,smolvlm-500m,Blue.,True,True,True
+B06ZY6K74G,smolvlm-500m,Gray.,True,True,True
+B07RW79C8F,smolvlm-500m,Brown.,True,True,True
+B075Z3SBV2,smolvlm-500m,Brown.,True,True,True
+B00B7GV4JC,smolvlm-500m,Black.,True,True,True
+B08GKZS23J,smolvlm-500m,Black.,True,True,True
+B07ZQWKND8,smolvlm-500m,White.,True,True,True
+B07RL2QYN4,smolvlm-500m,Brown.,True,True,True
+B07YRVRLZ2,smolvlm-500m,Purple.,True,True,True
+B07FP42KL8,smolvlm-500m,Black.,False,False,True
+B07MD9K5G1,smolvlm-500m,Black.,False,True,True
+B07TVD3B7P,smolvlm-500m,Blue.,True,True,True
+B07BDZ8TXZ,smolvlm-500m,Red.,True,True,True
+B083PB64KZ,smolvlm-500m,Brown.,True,True,True
+B075YLTFH9,smolvlm-500m,Gray.,False,True,True
+B075Z4M1KG,smolvlm-500m,Black.,True,True,True
+B07CQ13RD5,smolvlm-500m,Black.,True,True,True
+B0773KLD71,smolvlm-500m,Black.,True,True,True
+B071F6W896,smolvlm-500m,Black.,True,True,True
+B073NZGLR7,smolvlm-500m,White.,False,False,True
+B07HGD8MFB,smolvlm-500m,Black.,True,True,True
+B07GFWR8BP,smolvlm-500m,Black.,True,True,True
+B0719STLRW,smolvlm-500m,Red.,True,True,True
+B075X3SHW4,smolvlm-500m,Blue.,True,True,True
+B08G1TN3Y8,smolvlm-500m,Black.,True,True,True
+B07Q8QK19L,smolvlm-500m,Yellow.,False,True,True
+B07Z5BV41Y,smolvlm-500m,Orange.,True,True,True
+B07GL8GHLH,smolvlm-500m,White.,False,False,True
+B07H9GMXRJ,smolvlm-500m,Blue.,True,True,True
+B07DBFFHXP,smolvlm-500m,Gray.,True,True,True
+B089QZJRP4,smolvlm-500m,White.,False,False,True
+B07WRJF3MS,smolvlm-500m,Gray.,False,True,True
+B0843Y9NM7,smolvlm-500m,Blue.,False,True,True
+B07YJD9K21,smolvlm-500m,White.,True,True,True
+B07Q7551WX,smolvlm-500m,Brown.,True,True,True
+B07T616NXL,smolvlm-500m,Red.,True,True,True
+B07VSFK6J3,smolvlm-500m,Black.,True,True,True
+B07KR4GYCH,smolvlm-500m,White.,False,True,True
+B07RM3LN2K,smolvlm-500m,Black.,True,True,True
+B075RFJMCZ,smolvlm-500m,Black.,True,True,True
+B082JHBD9S,smolvlm-500m,Black.,True,True,True
+B0142RX1DE,smolvlm-500m,Gray.,False,True,True
+B07SLHRDV3,smolvlm-500m,Black.,True,True,True
+B07XLB9Z1P,smolvlm-500m,Pink.,False,False,True
+B07TK3YY8H,smolvlm-500m,Yellow.,True,True,True
+B0134V29UA,smolvlm-500m,Black.,True,True,True
+B075YQXRD4,smolvlm-500m,Red.,True,True,True
+B07ZXK3R81,smolvlm-500m,Red.,False,True,True
+B07D4NBL65,smolvlm-500m,Black.,True,True,True
+B07PV391X6,smolvlm-500m,Black.,False,True,True
+B01LR5S6HK,smolvlm-500m,Blue.,True,True,True
+B07CSY4N6H,smolvlm-500m,Black.,False,True,True
+B07RSRPDPD,smolvlm-500m,Blue.,True,True,True
+B07HGD1PM1,smolvlm-500m,Gray.,True,True,True
+B016APKRJC,smolvlm-500m,Blue.,True,True,True
+B07P6P3L74,smolvlm-500m,Black.,False,True,True
+B0888M8SYT,smolvlm-500m,Black.,False,False,True
+B07RWK355K,smolvlm-500m,White.,True,True,True
+B07DB8V5PB,smolvlm-500m,Gray.,True,True,True
+B075R9S6BQ,smolvlm-500m,Black.,True,True,True
+B07L3WRJ6R,smolvlm-500m,Beige.,True,True,True
+B07RMZ83ZY,smolvlm-500m,Brown.,True,True,True
+B015FON06G,smolvlm-500m,Blue.,True,True,True
+B07DBHFDQW,smolvlm-500m,White.,True,True,True
+B073Q5HG7G,smolvlm-500m,Black.,True,True,True
+B08CGSSCB8,smolvlm-500m,Brown.,False,True,True
+B01F2O1GRY,smolvlm-500m,Black.,True,True,True
+B07Q74DJ9L,smolvlm-500m,White.,True,True,True
+B075YN3HN9,smolvlm-500m,Brown.,False,True,True
+B07P5LN3XK,smolvlm-500m,Brown.,True,True,True
+B07L36MHHG,smolvlm-500m,Brown.,True,True,True
+B075XV4CFN,smolvlm-500m,Blue.,True,True,True
+B0719STDHT,smolvlm-500m,Gray.,True,True,True
+B07BMXDJFX,smolvlm-500m,Black.,True,True,True
+B083PB2HYY,smolvlm-500m,Blue.,True,True,True
+B07CRXY5P6,smolvlm-500m,Brown.,False,True,True
+B08GKXV366,smolvlm-500m,BLUE.,False,True,True
+B07TS33SKB,smolvlm-500m,Red.,True,True,True
+B075ZR4TSQ,smolvlm-500m,Yellow.,True,True,True
+B007M6GZQ8,smolvlm-500m,White.,False,True,True
+B07Q381TZ4,smolvlm-500m,Brown.,True,True,True
+B08GKZZ76K,smolvlm-500m,Black.,True,True,True
+B075R8Z654,smolvlm-500m,Black.,True,True,True
+B07PHRLKDW,smolvlm-500m,Blue.,True,True,True
+B083P9HWT6,smolvlm-500m,Gray.,False,True,True
+B087LV8VLQ,smolvlm-500m,Black.,True,True,True
+B07B7BDW51,smolvlm-500m,Blue.,True,True,True
+B07Q1CMGFW,smolvlm-500m,Brown.,True,True,True
+B08BRD4BCT,smolvlm-500m,Blue.,True,True,True
+B07ZKZYP44,smolvlm-500m,Black.,False,False,True
+B07V9DYG7P,smolvlm-500m,Gray.,True,True,True
+B0817CMVMY,smolvlm-500m,Black.,True,True,True
+B0847F7F4X,smolvlm-500m,Gray.,True,True,True
+B086GM9TTD,smolvlm-500m,Black.,True,True,True
+B07P886K8Y,smolvlm-500m,Gray.,True,True,True
+B0874YN8B9,smolvlm-500m,Black.,True,True,True
+B07Y5C9V4J,smolvlm-500m,Orange.,True,True,True
+B075Z8GZ9X,smolvlm-500m,Brown.,True,True,True
+B08GKZWG15,smolvlm-500m,Black.,True,True,True
+B07TRM9MR7,smolvlm-500m,Purple.,True,True,True
+B082Y9P7ZL,smolvlm-500m,Black.,True,True,True
+B08511K2F3,smolvlm-500m,Black.,True,True,True
+B07PY4TX8B,smolvlm-500m,Black.,True,True,True
+B071X43YBB,smolvlm-500m,White.,True,True,True
+B07QBMQ4LN,smolvlm-500m,Brown.,True,True,True
+B07WJ58GDB,smolvlm-500m,Black.,False,True,True
+B0814SVJ1H,smolvlm-500m,Pink.,True,True,True
+B08B2W8C36,smolvlm-500m,Brown.,False,True,True
+B07BWJCPNW,smolvlm-500m,Beige.,True,True,True
+B07CWJ8QRN,smolvlm-500m,Gray.,True,True,True
+B07DBJJ6Y6,smolvlm-500m,Gray.,True,True,True
+B07JLZ7QDP,smolvlm-500m,Gray.,True,True,True
+B081F7HKKD,smolvlm-500m,White.,True,True,True
+B07FFJZ2J9,smolvlm-500m,Beige.,True,True,True
+B07MHMNK1L,smolvlm-500m,White.,False,True,True
+B07FY38LMZ,smolvlm-500m,White.,False,False,True
+B0006Q5UWQ,smolvlm-500m,Brown.,True,True,True
+B07GNWMK1S,smolvlm-500m,Black.,True,True,True
+B07MHMGJMM,smolvlm-500m,Black.,True,True,True
+B07QS2CZT9,smolvlm-500m,Red.,True,True,True
+B08GL2FC6R,smolvlm-500m,Black.,True,True,True
+B07L2XJC24,smolvlm-500m,Brown.,True,True,True
+B07RQMSJRX,smolvlm-500m,Brown.,True,True,True
+B07VCJ9MTC,smolvlm-500m,White.,True,True,True
+B076N6P8HC,smolvlm-500m,Blue.,True,True,True
+B07G2RHL73,smolvlm-500m,Gray.,False,True,True
+B07PYBMNH3,smolvlm-500m,Blue.,True,True,True
+B083PB6NBF,smolvlm-500m,Black.,True,True,True
+B071X93RGW,smolvlm-500m,Blue.,True,True,True
+B083P8XPRX,smolvlm-500m,Black.,True,True,True
+B087ZFFSZB,smolvlm-500m,Black.,True,True,True
+B07DB92L3R,smolvlm-500m,Beige.,True,True,True
+B0851XD9HK,smolvlm-500m,Black.,True,True,True
+B07CT6G9HD,smolvlm-500m,Brown.,True,True,True
+B084S6TSJX,smolvlm-500m,Black.,False,True,True
+B07MBFF1M7,smolvlm-500m,Gray.,True,True,True
+B07BL969LB,smolvlm-500m,Blue.,True,True,True
+B07FR8GK5R,smolvlm-500m,Brown.,True,True,True
+B007P0WT8Y,smolvlm-500m,Brown.,True,True,True
+B07L3TRHP6,smolvlm-500m,Green.,False,False,True
+B015FOMVAM,smolvlm-500m,Purple.,False,True,True
+B083P9TJ3V,smolvlm-500m,Black.,True,True,True
+B071J4VX6D,smolvlm-500m,White.,False,False,True
+B082XLG9TD,smolvlm-500m,White.,True,True,True
+B083PBS4GB,smolvlm-500m,Black.,True,True,True
+B087MFJCQ4,smolvlm-500m,White.,True,True,True
+B084DPZFHL,smolvlm-500m,Black.,False,False,True
+B07Z18S9ZW,smolvlm-500m,Brown.,True,True,True
+B07QZRPGF8,smolvlm-500m,Black.,True,True,True
+B0756H8HMV,smolvlm-500m,Black.,True,True,True
+B07HSGCNGT,smolvlm-500m,Brown.,False,True,True
+B07F8YFZ86,smolvlm-500m,Black.,True,True,True
+B07TZ9BGPC,smolvlm-500m,Brown.,True,True,True
+B07SCKV46L,smolvlm-500m,Beige.,True,True,True
+B081HD9TRN,smolvlm-500m,Blue.,True,True,True
+B00BCEJ0E0,smolvlm-500m,Black.,True,True,True
+B08C3Y6ZHK,smolvlm-500m,Red.,True,True,True
+B00JKQKAYG,smolvlm-500m,Red.,False,True,True
+B07HZ57QD3,smolvlm-500m,Gray.,True,True,True
+B07QW4YS6B,smolvlm-500m,Black.,True,True,True
+B07X182QDT,smolvlm-500m,Beige.,True,True,True
+B07YLT5PYY,smolvlm-500m,Green.,True,True,True
+B06WVSLSP3,smolvlm-500m,Black.,True,True,True
+B08GL2HM1Z,smolvlm-500m,Brown.,False,True,True
+B01N9851CO,smolvlm-500m,Blue.,True,True,True
+B082Q1LC5W,smolvlm-500m,White.,True,True,True
+B085LB4L2V,smolvlm-500m,Gray.,True,True,True
+B07SCCBRZC,smolvlm-500m,White.,True,True,True
+B07Q3Y23R3,smolvlm-500m,Blue.,True,True,True
+B07Z9QJSSS,smolvlm-500m,Brown.,True,True,True
+B082DVB1MF,smolvlm-500m,Silver.,False,False,False
+B07GS1HV99,smolvlm-500m,Black.,False,True,True
+B0891HQ9FY,smolvlm-500m,White.,False,False,True
+B073P1S8VZ,smolvlm-500m,Gray.,False,True,True
+B079DFZYC4,smolvlm-500m,Purple.,True,True,True
+B07WL4VPQV,smolvlm-500m,Black.,True,True,True
+B07Z42JJXK,smolvlm-500m,Brown.,True,True,True
+B07QD5T2L7,smolvlm-500m,Black.,True,True,True
+B07HGJLHB5,smolvlm-500m,Gray.,True,True,True
+B08H2KT83T,smolvlm-500m,Black.,True,True,True
+B07FQLJQ85,smolvlm-500m,Green.,True,True,True
+B0721K4444,qwen2vl-2b,blue,False,False,True
+B011462GF0,qwen2vl-2b,red,True,True,True
+B000RGWFWS,qwen2vl-2b,The main color of the Product is white.,False,False,True
+B07ZDFP21T,qwen2vl-2b,The main color of the product in the image is yellow.,False,False,True
+B07X11YNJT,qwen2vl-2b,Gray,True,True,True
+B07SGFW8LZ,qwen2vl-2b,beige,True,True,True
+B079TYMQYQ,qwen2vl-2b,The main color of the product in the image is brown.,True,True,True
+B01KBEOL5E,qwen2vl-2b,Black,True,True,True
+B07M5M6CZD,qwen2vl-2b,The main color of the Product in this image is black.,True,True,True
+B0824F5SK3,qwen2vl-2b,The main color of the Product is orange.,False,True,True
+B07M8N4Y82,qwen2vl-2b,blue,True,True,True
+B07P1TKPSN,qwen2vl-2b,The main color of the Product is brown.,True,True,True
+B005T606U4,qwen2vl-2b,brown,True,True,True
+B08378X4JF,qwen2vl-2b,The main color of the product in this image is blue.,True,True,True
+B086KFLHGN,qwen2vl-2b,Gray,True,True,True
+B07WR34X7C,qwen2vl-2b,The main color of the product in the image is beige.,True,True,True
+B07Q2G6VQH,qwen2vl-2b,red,True,True,True
+B07ML8C2RS,qwen2vl-2b,The main color of the Product image is orange.,False,False,True
+B07Z6677Y9,qwen2vl-2b,Black,True,True,True
+B073G6GTQP,qwen2vl-2b,green,True,True,True
+B07P5LN1YJ,qwen2vl-2b,The main color of the product in the image is gray.,True,True,True
+B07H41TYM9,qwen2vl-2b,blue,True,True,True
+B083KSJ3CG,qwen2vl-2b,The main color of the product in this image is white.,True,True,True
+B081FHG688,qwen2vl-2b,brown,True,True,True
+B089MX7MVD,qwen2vl-2b,brown,True,True,True
+B07PB558MB,qwen2vl-2b,The main color of the Product image is black.,True,True,True
+B074F11NN3,qwen2vl-2b,The main color of the product in this image is green.,True,True,True
+B07BDZMGCM,qwen2vl-2b,orange,True,True,True
+B0847X4L32,qwen2vl-2b,brown,True,True,True
+B07XBR6CN5,qwen2vl-2b,blue,True,True,True
+B07Q2P8D81,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B07VP4BHG8,qwen2vl-2b,blue,True,True,True
+B075YYSTM5,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B07WNNYS1X,qwen2vl-2b,blue,True,True,True
+B07HSF8FXH,qwen2vl-2b,blue,True,True,True
+B07RFWLC72,qwen2vl-2b,The main color of the Product in this image is lavender.,True,True,True
+B07VT186C4,qwen2vl-2b,The main color of the product in this image is blue.,True,True,True
+B0845CB9TN,qwen2vl-2b,The main color of the product in the image is pink.,True,True,True
+B07FFW7QG2,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B07R3FB1X2,qwen2vl-2b,The main color of the Product in this image is white.,False,False,True
+B078H6565T,qwen2vl-2b,The main color of the product in the image is orange.,True,True,True
+B07TJK1LJW,qwen2vl-2b,red,True,True,True
+B081FHG6BC,qwen2vl-2b,brown,True,True,True
+B07WRJFBRT,qwen2vl-2b,The main color of the product in the image is beige.,True,True,True
+B07D6C6HY6,qwen2vl-2b,The main color of the product in this image is gray.,True,True,True
+B083P9716T,qwen2vl-2b,The main color of the product in this image is black.,True,True,True
+B07PVBX2X1,qwen2vl-2b,The main color of the Product name in this image is black,True,True,True
+B07B7B8KNR,qwen2vl-2b,The main color of the product in the image is brown.,True,True,True
+B07PCDMZBK,qwen2vl-2b,The main color of the product in this image is black.,True,True,True
+B07RR9G2WR,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B07HMG2K51,qwen2vl-2b,Gray,True,True,True
+B079QB3GM6,qwen2vl-2b,The main color of the Product in this image is black.,True,True,True
+B07YFG4GF1,qwen2vl-2b,white,True,True,True
+B07HK3F2NH,qwen2vl-2b,Black,True,True,True
+B085LQK93C,qwen2vl-2b,Gray,True,True,True
+B001CGJ0OS,qwen2vl-2b,white,True,True,True
+B08GKYXCXF,qwen2vl-2b,The main color of the product in this image is yellow.,False,False,True
+B01GGKYKQM,qwen2vl-2b,Black,True,True,True
+B07PR17XV4,qwen2vl-2b,The main color of the Product in the image is black.,True,True,True
+B07HSKB7FP,qwen2vl-2b,The main color of the Product in the image is brown.,False,True,True
+B0753R4CKW,qwen2vl-2b,pink,False,False,True
+B07FQXW57N,qwen2vl-2b,The main color of the product in this image is teal.,False,False,False
+B07X5Y9CKL,qwen2vl-2b,white,True,True,True
+B07X8WBVHJ,qwen2vl-2b,The main color of the product in the image is light gray,True,True,True
+B073P58BZG,qwen2vl-2b,gray,False,True,True
+B082DVJGTB,qwen2vl-2b,The main color of the product in the image is chrome.,False,False,False
+B07WJ72DXJ,qwen2vl-2b,brown,True,True,True
+B074DY8JYS,qwen2vl-2b,blue,True,True,True
+B07VQ737HP,qwen2vl-2b,Tan,True,True,True
+B07XRYBSQM,qwen2vl-2b,white,False,True,True
+B082DT1CY1,qwen2vl-2b,The main color of the product in this image is green.,False,False,True
+B07QVL4P9X,qwen2vl-2b,brown,True,True,True
+B075Z31PBJ,qwen2vl-2b,The main color of the product in the image is blue.,True,True,True
+B07B7J8HFV,qwen2vl-2b,The main color of the product in the image is gray.,True,True,True
+B07XZKBMLS,qwen2vl-2b,The main color of the product in the image is beige.,True,True,True
+B07B6LFYWG,qwen2vl-2b,The main color of the Product in the image is black.,True,True,True
+B079TJT9WQ,qwen2vl-2b,brown,True,True,True
+B00L47YXRE,qwen2vl-2b,The main color of the product in the image is silver.,False,False,False
+B07WN53W8K,qwen2vl-2b,blue,True,True,True
+B0843YGMSC,qwen2vl-2b,gray,True,True,True
+B07VYJVMYY,qwen2vl-2b,white,True,True,True
+B0828FHKHR,qwen2vl-2b,gray,True,True,True
+B07DJD4W7G,qwen2vl-2b,The main color of the product in this image is red.,True,True,True
+B074DZBZK8,qwen2vl-2b,black,True,True,True
+B0846BS1VG,qwen2vl-2b,gray,False,True,True
+B07V3CJGQY,qwen2vl-2b,beige,True,True,True
+B08299QTHX,qwen2vl-2b,blue,True,True,True
+B075T4R6QB,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B07WR41BLM,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B07DJLPCF9,qwen2vl-2b,The main color of the product in this image is green.,True,True,True
+B08F79X94T,qwen2vl-2b,The main color of the product in the image is white.,True,True,True
+B07BKKYCDS,qwen2vl-2b,red,True,True,True
+B07SPWT6G6,qwen2vl-2b,red,True,True,True
+B07M9YRFKW,qwen2vl-2b,The main color of the product in the image is green.,True,True,True
+B07HK86SNP,qwen2vl-2b,black,True,True,True
+B07ZFPY6YD,qwen2vl-2b,brown,True,True,True
+B07B7BX336,qwen2vl-2b,The main color of the product in the image is brown.,True,True,True
+B07FKS45HW,qwen2vl-2b,The main color of the Product in this image is beige.,True,True,True
+B07KR7KBF8,qwen2vl-2b,The main color of the Product is beige.,True,True,True
+B07X8NDNSM,qwen2vl-2b,The main color of the Product in this image is burgundy,False,True,True
+B07VSFL77Q,qwen2vl-2b,brown,True,True,True
+B074DX58B4,qwen2vl-2b,The main color of the product in this image is navy blue,True,True,True
+B0853WZH9B,qwen2vl-2b,The main color of the Product is black.,True,True,True
+B07WRJFP5J,qwen2vl-2b,The main color of the product in the image is beige.,True,True,True
+B07VQ72FFZ,qwen2vl-2b,blue,True,True,True
+B086QJF5RC,qwen2vl-2b,green,True,True,True
+B07YGC11WX,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B07PBZL4SK,qwen2vl-2b,gray,False,True,True
+B07GNCVKSG,qwen2vl-2b,white,True,True,True
+B07DDPQ1JD,qwen2vl-2b,The main color of the product in the image is gray.,True,True,True
+B0728NW8FP,qwen2vl-2b,blue,True,True,True
+B07WRJFN95,qwen2vl-2b,blue,True,True,True
+B07BDYPL2B,qwen2vl-2b,The main color of the product in this image is blue.,True,True,True
+B081FHFLWC,qwen2vl-2b,Black,True,True,True
+B07YX8FWX9,qwen2vl-2b,Black,True,True,True
+B075T4CJTY,qwen2vl-2b,The main color of the product in this image is black.,True,True,True
+B07WNCB5MD,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B08BMH4BH3,qwen2vl-2b,black,True,True,True
+B07F45X594,qwen2vl-2b,green,True,True,True
+B07B4ML8SY,qwen2vl-2b,blue,True,True,True
+B06ZY6K74G,qwen2vl-2b,The main color of the product in the image is gray.,True,True,True
+B07RW79C8F,qwen2vl-2b,brown,True,True,True
+B075Z3SBV2,qwen2vl-2b,brown,True,True,True
+B00B7GV4JC,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B08GKZS23J,qwen2vl-2b,The main color of the product in the image is brown.,False,True,True
+B07ZQWKND8,qwen2vl-2b,white,True,True,True
+B07RL2QYN4,qwen2vl-2b,brown,True,True,True
+B07YRVRLZ2,qwen2vl-2b,purple,True,True,True
+B07FP42KL8,qwen2vl-2b,The main color of the product name in this image is black,False,False,True
+B07MD9K5G1,qwen2vl-2b,The main color of the Product is Brown.,True,True,True
+B07TVD3B7P,qwen2vl-2b,blue,True,True,True
+B07BDZ8TXZ,qwen2vl-2b,red,True,True,True
+B083PB64KZ,qwen2vl-2b,The main color of the product in the image is brown.,True,True,True
+B075YLTFH9,qwen2vl-2b,The main color of the product in this image is black.,True,True,True
+B075Z4M1KG,qwen2vl-2b,black,True,True,True
+B07CQ13RD5,qwen2vl-2b,black,True,True,True
+B0773KLD71,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B071F6W896,qwen2vl-2b,The main color of the Product in this image is black.,True,True,True
+B073NZGLR7,qwen2vl-2b,black,True,True,True
+B07HGD8MFB,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B07GFWR8BP,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B0719STLRW,qwen2vl-2b,The main color of the product in this image is red.,True,True,True
+B075X3SHW4,qwen2vl-2b,The main color of the Product in the image is blue.,True,True,True
+B08G1TN3Y8,qwen2vl-2b,gray,False,True,True
+B07Q8QK19L,qwen2vl-2b,The main color of the product in the image is yellow.,False,True,True
+B07Z5BV41Y,qwen2vl-2b,orange,True,True,True
+B07GL8GHLH,qwen2vl-2b,The main color of the Product in this image is blue.,True,True,True
+B07H9GMXRJ,qwen2vl-2b,blue,True,True,True
+B07DBFFHXP,qwen2vl-2b,Gray,True,True,True
+B089QZJRP4,qwen2vl-2b,The main color of the product in the image is white.,False,False,True
+B07WRJF3MS,qwen2vl-2b,The main color of the product in this image is beige.,True,True,True
+B0843Y9NM7,qwen2vl-2b,gray,True,True,True
+B07YJD9K21,qwen2vl-2b,white,True,True,True
+B07Q7551WX,qwen2vl-2b,brown,True,True,True
+B07T616NXL,qwen2vl-2b,red,True,True,True
+B07VSFK6J3,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B07KR4GYCH,qwen2vl-2b,The main color of the Product name in this image is beige,True,True,True
+B07RM3LN2K,qwen2vl-2b,black,True,True,True
+B075RFJMCZ,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B082JHBD9S,qwen2vl-2b,black,True,True,True
+B0142RX1DE,qwen2vl-2b,The main color of the product in the image is gray.,False,True,True
+B07SLHRDV3,qwen2vl-2b,Black,True,True,True
+B07XLB9Z1P,qwen2vl-2b,The main color of the product in the image is pink.,False,False,True
+B07TK3YY8H,qwen2vl-2b,The main color of the Product is yellow.,True,True,True
+B0134V29UA,qwen2vl-2b,The main color of the product in this image is black.,True,True,True
+B075YQXRD4,qwen2vl-2b,The main color of the Product is red.,True,True,True
+B07ZXK3R81,qwen2vl-2b,orange,True,True,True
+B07D4NBL65,qwen2vl-2b,black,True,True,True
+B07PV391X6,qwen2vl-2b,The main color of the product in the image is black.,False,True,True
+B01LR5S6HK,qwen2vl-2b,blue,True,True,True
+B07CSY4N6H,qwen2vl-2b,The main color of the Product is black.,False,True,True
+B07RSRPDPD,qwen2vl-2b,The main color of the product in this image is blue.,True,True,True
+B07HGD1PM1,qwen2vl-2b,gray,True,True,True
+B016APKRJC,qwen2vl-2b,blue,True,True,True
+B07P6P3L74,qwen2vl-2b,blue,False,True,True
+B0888M8SYT,qwen2vl-2b,The main color of the product in the image is white.,True,True,True
+B07RWK355K,qwen2vl-2b,The main color of the Product in this image is white.,True,True,True
+B07DB8V5PB,qwen2vl-2b,Gray,True,True,True
+B075R9S6BQ,qwen2vl-2b,The main color of the Product in this image is black.,True,True,True
+B07L3WRJ6R,qwen2vl-2b,Tan,True,True,True
+B07RMZ83ZY,qwen2vl-2b,The main color of the product in the image is brown.,True,True,True
+B015FON06G,qwen2vl-2b,blue,True,True,True
+B07DBHFDQW,qwen2vl-2b,White,True,True,True
+B073Q5HG7G,qwen2vl-2b,black,True,True,True
+B08CGSSCB8,qwen2vl-2b,brown,False,True,True
+B01F2O1GRY,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B07Q74DJ9L,qwen2vl-2b,white,True,True,True
+B075YN3HN9,qwen2vl-2b,The main color of the product in the image is brown.,False,True,True
+B07P5LN3XK,qwen2vl-2b,brown,True,True,True
+B07L36MHHG,qwen2vl-2b,The main color of the product in the image is brown.,True,True,True
+B075XV4CFN,qwen2vl-2b,blue,True,True,True
+B0719STDHT,qwen2vl-2b,gray,True,True,True
+B07BMXDJFX,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B083PB2HYY,qwen2vl-2b,The main color of the product in the image is blue.,True,True,True
+B07CRXY5P6,qwen2vl-2b,brown,False,True,True
+B08GKXV366,qwen2vl-2b,The main color of the product in the image is blue.,False,True,True
+B07TS33SKB,qwen2vl-2b,The main color of the Product in this image is red.,True,True,True
+B075ZR4TSQ,qwen2vl-2b,yellow,True,True,True
+B007M6GZQ8,qwen2vl-2b,white,False,True,True
+B07Q381TZ4,qwen2vl-2b,brown,True,True,True
+B08GKZZ76K,qwen2vl-2b,The main color of the product in this image is brown.,False,True,True
+B075R8Z654,qwen2vl-2b,The main color of the product in this image is black.,True,True,True
+B07PHRLKDW,qwen2vl-2b,The main color of the backpack in the image is blue.,True,True,True
+B083P9HWT6,qwen2vl-2b,The main color of the product in this image is black.,True,True,True
+B087LV8VLQ,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B07B7BDW51,qwen2vl-2b,blue,True,True,True
+B07Q1CMGFW,qwen2vl-2b,brown,True,True,True
+B08BRD4BCT,qwen2vl-2b,The main color of the Product image is blue.,True,True,True
+B07ZKZYP44,qwen2vl-2b,The main color of the Product in this image is red.,True,True,True
+B07V9DYG7P,qwen2vl-2b,gray,True,True,True
+B0817CMVMY,qwen2vl-2b,Black,True,True,True
+B0847F7F4X,qwen2vl-2b,The main color of the product in the image is gray.,True,True,True
+B086GM9TTD,qwen2vl-2b,The main color of the Product in the image is black.,True,True,True
+B07P886K8Y,qwen2vl-2b,The main color of the Product is gray.,True,True,True
+B0874YN8B9,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B07Y5C9V4J,qwen2vl-2b,yellow,False,True,True
+B075Z8GZ9X,qwen2vl-2b,brown,True,True,True
+B08GKZWG15,qwen2vl-2b,The main color of the product in this image is brown.,False,True,True
+B07TRM9MR7,qwen2vl-2b,The main color of the product in the image is purple.,True,True,True
+B082Y9P7ZL,qwen2vl-2b,Black,True,True,True
+B08511K2F3,qwen2vl-2b,Black,True,True,True
+B07PY4TX8B,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B071X43YBB,qwen2vl-2b,blue,False,False,True
+B07QBMQ4LN,qwen2vl-2b,brown,True,True,True
+B07WJ58GDB,qwen2vl-2b,brown,True,True,True
+B0814SVJ1H,qwen2vl-2b,The main color of the product in the image is pink.,True,True,True
+B08B2W8C36,qwen2vl-2b,The main color of the product in the image is brown.,False,True,True
+B07BWJCPNW,qwen2vl-2b,The main color of the Product in the image is beige.,True,True,True
+B07CWJ8QRN,qwen2vl-2b,The main color of the product in the image is gray.,True,True,True
+B07DBJJ6Y6,qwen2vl-2b,gray,True,True,True
+B07JLZ7QDP,qwen2vl-2b,The main color of the Product is gray.,True,True,True
+B081F7HKKD,qwen2vl-2b,White,True,True,True
+B07FFJZ2J9,qwen2vl-2b,The main color of the product in the image is beige.,True,True,True
+B07MHMNK1L,qwen2vl-2b,White,False,True,True
+B07FY38LMZ,qwen2vl-2b,blue,True,True,True
+B0006Q5UWQ,qwen2vl-2b,The main color of the product in the image is brown.,True,True,True
+B07GNWMK1S,qwen2vl-2b,The main color of the product in this image is black.,True,True,True
+B07MHMGJMM,qwen2vl-2b,black,True,True,True
+B07QS2CZT9,qwen2vl-2b,The main color of the product in the image is red.,True,True,True
+B08GL2FC6R,qwen2vl-2b,The main color of the product in this image is white.,False,False,True
+B07L2XJC24,qwen2vl-2b,The main color of the product in the image is brown.,True,True,True
+B07RQMSJRX,qwen2vl-2b,brown,True,True,True
+B07VCJ9MTC,qwen2vl-2b,white,True,True,True
+B076N6P8HC,qwen2vl-2b,blue,True,True,True
+B07G2RHL73,qwen2vl-2b,The main color of the product in the image is white.,False,True,True
+B07PYBMNH3,qwen2vl-2b,blue,True,True,True
+B083PB6NBF,qwen2vl-2b,The main color of the product in this image is black.,True,True,True
+B071X93RGW,qwen2vl-2b,blue,True,True,True
+B083P8XPRX,qwen2vl-2b,The main color of the product in this image is black.,True,True,True
+B087ZFFSZB,qwen2vl-2b,black,True,True,True
+B07DB92L3R,qwen2vl-2b,The main color of the product in the image is beige.,True,True,True
+B0851XD9HK,qwen2vl-2b,Black,True,True,True
+B07CT6G9HD,qwen2vl-2b,brown,True,True,True
+B084S6TSJX,qwen2vl-2b,The main color of the Product is gray.,True,True,True
+B07MBFF1M7,qwen2vl-2b,The main color of the product in the image is light blue,False,True,True
+B07BL969LB,qwen2vl-2b,blue,True,True,True
+B07FR8GK5R,qwen2vl-2b,brown,True,True,True
+B007P0WT8Y,qwen2vl-2b,brown,True,True,True
+B07L3TRHP6,qwen2vl-2b,white,True,True,True
+B015FOMVAM,qwen2vl-2b,Purple,False,True,True
+B083P9TJ3V,qwen2vl-2b,The main color of the product in the image is transparent.,False,False,False
+B071J4VX6D,qwen2vl-2b,blue,True,True,True
+B082XLG9TD,qwen2vl-2b,The main color of the product in the image is white.,True,True,True
+B083PBS4GB,qwen2vl-2b,The main color of the product in this image is black.,True,True,True
+B087MFJCQ4,qwen2vl-2b,The main color of the product in the image is white.,True,True,True
+B084DPZFHL,qwen2vl-2b,black,False,False,True
+B07Z18S9ZW,qwen2vl-2b,brown,True,True,True
+B07QZRPGF8,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B0756H8HMV,qwen2vl-2b,The main color of the product in this image is black.,True,True,True
+B07HSGCNGT,qwen2vl-2b,The main color of the Product in the image is brown.,False,True,True
+B07F8YFZ86,qwen2vl-2b,black,True,True,True
+B07TZ9BGPC,qwen2vl-2b,The main color of the product in the image is light brown,True,True,True
+B07SCKV46L,qwen2vl-2b,beige,True,True,True
+B081HD9TRN,qwen2vl-2b,The main color of the Product in the image is blue.,True,True,True
+B00BCEJ0E0,qwen2vl-2b,black,True,True,True
+B08C3Y6ZHK,qwen2vl-2b,red,True,True,True
+B00JKQKAYG,qwen2vl-2b,The main color of the product in the image is red.,False,True,True
+B07HZ57QD3,qwen2vl-2b,gray,True,True,True
+B07QW4YS6B,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B07X182QDT,qwen2vl-2b,beige,True,True,True
+B07YLT5PYY,qwen2vl-2b,green,True,True,True
+B06WVSLSP3,qwen2vl-2b,Black,True,True,True
+B08GL2HM1Z,qwen2vl-2b,The main color of the product in the image is brown.,False,True,True
+B01N9851CO,qwen2vl-2b,The main color of the product in this image is blue.,True,True,True
+B082Q1LC5W,qwen2vl-2b,The main color of the product in the image is white.,True,True,True
+B085LB4L2V,qwen2vl-2b,gray,True,True,True
+B07SCCBRZC,qwen2vl-2b,The main color of the Product is white.,True,True,True
+B07Q3Y23R3,qwen2vl-2b,blue,True,True,True
+B07Z9QJSSS,qwen2vl-2b,The main color of the product in the image is oak.,False,False,False
+B082DVB1MF,qwen2vl-2b,The main color of the product in the image is silver.,False,False,False
+B07GS1HV99,qwen2vl-2b,The main color of the product in the image is black.,False,True,True
+B0891HQ9FY,qwen2vl-2b,red,False,True,True
+B073P1S8VZ,qwen2vl-2b,The main color of the product in this image is white.,False,False,True
+B079DFZYC4,qwen2vl-2b,Purple,True,True,True
+B07WL4VPQV,qwen2vl-2b,Black,True,True,True
+B07Z42JJXK,qwen2vl-2b,brown,True,True,True
+B07QD5T2L7,qwen2vl-2b,Black,True,True,True
+B07HGJLHB5,qwen2vl-2b,gray,True,True,True
+B08H2KT83T,qwen2vl-2b,The main color of the product in the image is black.,True,True,True
+B07FQLJQ85,qwen2vl-2b,green,True,True,True
