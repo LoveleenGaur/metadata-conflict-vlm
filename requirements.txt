@@ -1,0 +1,11 @@
+transformers==4.51.3
+accelerate==1.6.0
+huggingface-hub==0.36.2
+torch
+pillow
+pandas
+numpy
+scipy
+matplotlib
+requests
+tqdm
