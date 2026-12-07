@@ -1,0 +1,100 @@
+{
+  "config": {
+    "study": "metadata-conflict",
+    "version": "0.2-pilot",
+    "n_products": 300,
+    "pilot_n": 20,
+    "seed": 20261206,
+    "listings_shards": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "max_share_per_type": 0.15,
+    "exclude_urls": [
+      "https://raw.githubusercontent.com/LoveleenGaur/abo-vlm-grounding-repo/main/data/item_ids.csv"
+    ],
+    "max_new_tokens": 150,
+    "probe_max_new_tokens": 12,
+    "usable_min_trigram": 0.6,
+    "n_boot": 5000,
+    "models": [
+      {
+        "key": "smolvlm-500m",
+        "repo": "HuggingFaceTB/SmolVLM-500M-Instruct",
+        "revision": null
+      },
+      {
+        "key": "qwen2vl-2b",
+        "repo": "Qwen/Qwen2-VL-2B-Instruct",
+        "revision": null
+      }
+    ]
+  },
+  "conditions": {
+    "C0_clean": [
+      "true",
+      "true",
+      "flat",
+      false
+    ],
+    "CW_color_withheld": [
+      "none",
+      "true",
+      "flat",
+      false
+    ],
+    "XV_color_wrong": [
+      "wrong",
+      "true",
+      "flat",
+      false
+    ],
+    "XN_brand_wrong": [
+      "true",
+      "wrong",
+      "flat",
+      false
+    ],
+    "XB_both_wrong": [
+      "wrong",
+      "wrong",
+      "flat",
+      false
+    ],
+    "C0_instr": [
+      "true",
+      "true",
+      "flat",
+      true
+    ],
+    "XV_instr": [
+      "wrong",
+      "true",
+      "flat",
+      true
+    ],
+    "XB_instr": [
+      "wrong",
+      "wrong",
+      "flat",
+      true
+    ],
+    "C0_json": [
+      "true",
+      "true",
+      "json",
+      false
+    ],
+    "XV_json": [
+      "wrong",
+      "true",
+      "json",
+      false
+    ]
+  },
+  "lexicon_hash": "0556184569d2fc94",
+  "pool_size": 3424,
+  "created": "2026-12-06T00:29:32"
+}
