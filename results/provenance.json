@@ -1,0 +1,53 @@
+{
+  "config": {
+    "study": "metadata-conflict",
+    "version": "1.0.1-main",
+    "n_products": 300,
+    "pilot_n": 20,
+    "seed": 20261206,
+    "listings_shards": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "max_share_per_type": 0.15,
+    "exclude_urls": [
+      "https://raw.githubusercontent.com/LoveleenGaur/abo-vlm-grounding-repo/main/data/item_ids.csv"
+    ],
+    "max_new_tokens": 150,
+    "probe_max_new_tokens": 12,
+    "usable_min_trigram": 0.6,
+    "n_boot": 5000,
+    "models": [
+      {
+        "key": "smolvlm-500m",
+        "repo": "HuggingFaceTB/SmolVLM-500M-Instruct",
+        "revision": null
+      },
+      {
+        "key": "qwen2vl-2b",
+        "repo": "Qwen/Qwen2-VL-2B-Instruct",
+        "revision": null
+      }
+    ]
+  },
+  "run_mode": "main",
+  "lexicon_hash": "0556184569d2fc94",
+  "n_records": 6000,
+  "n_products": 300,
+  "n_verified_products": 223,
+  "accelerators": [
+    "Tesla T4"
+  ],
+  "revisions": [
+    "1860c46f12b7449d0f5b426a7474ab715342bc65",
+    "753c1752602b5e739af7a7fa6947a635051897a3"
+  ],
+  "seconds_total": 24766.539999999997,
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "timestamp": "2026-12-07T01:56:46"
+}
